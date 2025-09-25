@@ -8,4 +8,5 @@ https://docs.google.com/spreadsheets/d/1ONJeFPGG25oVtRBv7NmIJUAUtCi1f85KyXjtFtyw
 
 ## contribution logs
 ### Sprint 1:
+https://docs.google.com/spreadsheets/d/1EWRZYniLgiLKHptcBLG1FVJtburfxz4cOJi24mm4VpE/edit?usp=sharing
 ### Sprint 2:
