@@ -10,3 +10,4 @@ https://docs.google.com/spreadsheets/d/1ONJeFPGG25oVtRBv7NmIJUAUtCi1f85KyXjtFtyw
 ### Sprint 1:
 https://docs.google.com/spreadsheets/d/1EWRZYniLgiLKHptcBLG1FVJtburfxz4cOJi24mm4VpE/edit?usp=sharing
 ### Sprint 2:
+https://docs.google.com/spreadsheets/d/1TVyM_Oh0fMYHpP0zF8D8Nj440JB2S9TStHuqmc_2K_Y/edit?usp=sharing
