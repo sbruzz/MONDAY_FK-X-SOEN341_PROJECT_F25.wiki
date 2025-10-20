@@ -5,7 +5,8 @@ https://docs.google.com/spreadsheets/d/1B1cqV4vkDfhgaWoSS42ogQVHHfeYSEA74Gg5VMem
 
 ### Sprint 2:
 https://docs.google.com/spreadsheets/d/1ONJeFPGG25oVtRBv7NmIJUAUtCi1f85KyXjtFtyws7U/edit?usp=sharing
-
+### Sprint 2:
+https://docs.google.com/spreadsheets/d/1UgJd1n-cMX5FCxW1s7bl9gwyaGRIOMZd3-0xbW9ZRZA/edit?usp=sharing
 ## contribution logs
 ### Sprint 1:
 https://docs.google.com/spreadsheets/d/1EWRZYniLgiLKHptcBLG1FVJtburfxz4cOJi24mm4VpE/edit?usp=sharing
