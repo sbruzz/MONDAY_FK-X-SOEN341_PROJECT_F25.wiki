@@ -1,4 +1,4 @@
-# Sprint 1 Meeting #03 - Sprint Review & Retrospective
+# Sprint 1 Meeting #04 - Sprint Review & Retrospective
 
 **Date:** 2025-09-24
 **Time:** 14:00 - 16:00
