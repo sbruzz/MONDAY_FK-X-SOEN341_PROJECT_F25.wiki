@@ -33,7 +33,7 @@ Sprint1/
 ### 📝 To Complete
 
 #### 1. Meeting Minutes
-**Location:** `Sprint1/MeetingMinutes/`
+**Location:** [Sprint one meeting minutes](https://github.com/sbruzz/MONDAY_FK-X-SOEN341_PROJECT_F25/wiki/Sprint-one-meeting-minutes)
 
 **Instructions:**
 - Copy and rename the template files with actual meeting dates
