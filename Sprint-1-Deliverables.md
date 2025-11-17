@@ -49,7 +49,7 @@ Sprint1/
 - Next meeting details
 
 #### 2. Individual Contribution Logs
-**Location:** `Sprint1/ContributionLogs/`
+**Location:** [Sprint One Contribution logs](https://github.com/sbruzz/MONDAY_FK-X-SOEN341_PROJECT_F25/wiki/Sprint-One-Contribution-logs)
 
 **Instructions:**
 - Each team member must fill out their own log
