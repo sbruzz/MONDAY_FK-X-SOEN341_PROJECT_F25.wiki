@@ -1,4 +1,4 @@
-# Sprint 1 Meeting #03 - Additional Discussions
+# Sprint 1 Meeting #04 - Additional Discussions
 
 **Date:** 2025-09-18
 **Time:** [Time not specified]
