@@ -7,5 +7,5 @@
 [0314501_Sprint1.md](https://github.com/sbruzz/MONDAY_FK-X-SOEN341_PROJECT_F25/blob/main/Sprint1/ContributionLogs/DmitriiCazacu_40314501_Sprint1.md)
 ### Nand Patel
 [6_Sprint1.md](https://github.com/sbruzz/MONDAY_FK-X-SOEN341_PROJECT_F25/blob/main/Sprint1/ContributionLogs/NandPatel_40294756_Sprint1.md)
-### Kevin UNg
+### Kevin Ung
 [8_Sprint1.md](https://github.com/sbruzz/MONDAY_FK-X-SOEN341_PROJECT_F25/blob/main/Sprint1/ContributionLogs/KevinUng_40259218_Sprint1.md)
