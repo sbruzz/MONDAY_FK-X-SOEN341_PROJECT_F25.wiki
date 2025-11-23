@@ -1,48 +1,36 @@
-# Sprint 2 Meeting #04 - UI Design & Testing Discussion
+# Sprint 2 Meeting #03 - SQL Discussion
 
-**Date:** 2025-10-06
-**Time:** [Duration: 1.0 hour]
+**Date:** 2025-10-07
+**Time:** [Duration: 0.33 hours / 20 minutes]
 **Location:** Discord Voice Channel
 **Scrum Master:** Kevin Ung
 
 ## Attendees
 - [x] Kevin Ung
-- [x] Nand Patel
 - [x] Salvatore Bruzzese
+- [x] Souleymane Camara
 
 ## Absent
-- Souleymane Camara
 - Dmitrii Cazacu
+- Nand Patel
 - Jack Di Spirito
 
 ## Agenda
-1. Proposed issues complexity
-2. UI design
-3. Unit testing
+1. SQL discussion
 
 ## Discussion Points
 
-### 1. Proposed Issues Complexity
-- Need for the proposed issues to be more complicated
-- Discussed complexity requirements for user stories
-- Reviewed current issue complexity
-
-### 2. UI Design
-- Discussion on UI design approach
-- Coordinated design consistency
-- Discussed responsive design requirements
-
-### 3. Unit Testing
-- Discussed unit testing strategies
-- Need for comprehensive test coverage
-- Testing approach for backend and frontend
+### 1. SQL Discussion
+- Discussion on SQL implementation
+- Database query optimization
+- Entity Framework Core usage
 
 ## Notes
-- Focus on making issues more complex
-- UI design coordination needed
-- Unit testing approach discussed
+- Brief SQL discussion session
+- Focused on database implementation details
 
 ---
 
 **Meeting Adjourned:** [Time not specified]
+
 
