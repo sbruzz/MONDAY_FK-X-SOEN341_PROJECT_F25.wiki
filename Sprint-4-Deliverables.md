@@ -1,4 +1,4 @@
 # Meeting minutes
-TBD
+[Sprint four meeting minutes](https://github.com/sbruzz/MONDAY_FK-X-SOEN341_PROJECT_F25/wiki/Sprint-four-meeting-minutes)
 # Contribution logs
-TBD
+[Sprint Four Contribution logs](https://github.com/sbruzz/MONDAY_FK-X-SOEN341_PROJECT_F25/wiki/Sprint-Four-Contribution-logs)
