@@ -1,5 +1,5 @@
 ## Here are the dates for the meetings:
-### 2025-10-01
+### 2025-10-04
 [S.02 meeting 1](https://github.com/sbruzz/MONDAY_FK-X-SOEN341_PROJECT_F25/wiki/S.02-meeting-1)
 ### 2025-10-06
 [S.02 meeting 2](https://github.com/sbruzz/MONDAY_FK-X-SOEN341_PROJECT_F25/wiki/S.02-meeting-2)
