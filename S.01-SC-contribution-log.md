@@ -16,10 +16,10 @@
 |------|----------|-------------|------------|-------------------|
 | Sept 9 | Team meeting | Sprint 1 kickoff and planning | 2 hours | - |
 | Sept 10 | Environment setup | Installed .NET 9.0 SDK and Visual Studio Code | 2 hours | - |
-| Sept 11 | Repository setup | Cloned repository and reviewed Razor Pages structure | 1.5 hours | - |
-| Sept 12 | Frontend development | Created Index.cshtml home page | 3 hours | Task.24 |
-| Sept 13 | Frontend development | Created Login.cshtml page | 3.5 hours | Task.18 |
-| Sept 14 | CSS styling | Applied initial styling to home and login pages | 2.5 hours | Task.24, Task.18 |
+| Sept 11 | Repository setup | Cloned repository and reviewed Razor Pages structure | 1.5 hours | Task.09 |
+| Sept 12 | Frontend development | Created Index.cshtml home page | 3 hours | Task.29 |
+| Sept 13 | Frontend development | Created Login.cshtml page | 3.5 hours | Task.31 |
+| Sept 14 | CSS styling | Applied initial styling to home and login pages | 2.5 hours | Task.31, Task.29 |
 
 **Total Time This Week:** 14.5 hours
 
@@ -32,11 +32,11 @@
 | Date | Activity | Description | Time Spent | Related Issue/Task |
 |------|----------|-------------|------------|-------------------|
 | Sept 16 | Team meeting | Mid-sprint check-in | 1.5 hours | - |
-| Sept 17 | Page models | Implemented Login.cshtml.cs PageModel | 3.5 hours | Task.18 |
-| Sept 18 | Frontend development | Created Events.cshtml browsing page | 4 hours | Task.26 |
-| Sept 19 | Frontend development | Created EventDetails.cshtml page | 3.5 hours | Task.27 |
-| Sept 20 | Form integration | Integrated login form with backend authentication | 3 hours | Task.18 |
-| Sept 21 | Testing | Tested login page and event browsing pages | 2 hours | Task.18, Task.26 |
+| Sept 17 | Page models | Implemented Login.cshtml.cs PageModel | 3.5 hours | Task.30 |
+| Sept 18 | Frontend development | Created Events.cshtml browsing page | 4 hours | Task.02 |
+| Sept 19 | Frontend development | Created EventDetails.cshtml page | 3.5 hours | Task.02|
+| Sept 20 | Form integration | Integrated login form with backend authentication | 3 hours | Task.30 |
+| Sept 21 | Testing | Tested login page and event browsing pages | 2 hours | Task.30, Task.02 |
 
 **Total Time This Week:** 17.5 hours
 
