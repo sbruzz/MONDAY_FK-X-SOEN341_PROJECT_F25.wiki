@@ -28,11 +28,11 @@
 | Date | Activity | Description | Time Spent | Related Issue/Task |
 |------|----------|-------------|------------|-------------------|
 | Sept 16 | Team meeting | Mid-sprint check-in | 1.5 hours | - |
-| Sept 17 | Backend development | Implemented signup logic for students | 4 hours | Task.21 |
-| Sept 18 | Testing | Tested database creation and seed data | 3 hours | Task.17 |
-| Sept 19 | Backend development | Created EventDetailsModel PageModel | 3.5 hours | Task.36 |
-| Sept 20 | Database optimization | Added indexes to frequently queried columns | 2.5 hours | Task.14 |
-| Sept 21 | Code review | Reviewed login backend implementation | 1 hour | Task.20 |
+| Sept 17 | Backend development | Implemented signup logic for students | 4 hours | Task.32 |
+| Sept 18 | Testing | Tested database creation and seed data | 3 hours | - |
+| Sept 19 | Backend development | Created EventDetailsModel PageModel | 3.5 hours | Task.01 |
+| Sept 20 | Database optimization | Added indexes to frequently queried columns | 2.5 hours | - |
+| Sept 21 | Code review | Reviewed login backend implementation | 1 hour | Task.30 |
 
 **Total Time This Week:** 15.5 hours
 
@@ -45,9 +45,9 @@
 | Date | Activity | Description | Time Spent | Related Issue/Task |
 |------|----------|-------------|------------|-------------------|
 | Sept 24 | Team meeting | Sprint 1 review and retrospective | 2 hours | - |
-| Sept 25 | Backend development | Implemented event creation backend logic | 4 hours | Task.42 |
-| Sept 26 | Testing | Integration testing for authentication | 2.5 hours | Task.25 |
-| Sept 27 | Database work | Added relationship configurations in OnModelCreating | 3 hours | Task.14 |
+| Sept 25 | Backend development | Implemented event creation backend logic | 4 hours | Task.13 |
+| Sept 26 | Testing | Integration testing for authentication | 2.5 hours | Task.33 |
+| Sept 27 | Database work | Added relationship configurations in OnModelCreating | 3 hours | Task.10 , Task.14 |
 | Sept 28 | Bug fixing | Fixed foreign key constraint issues | 2 hours | - |
 | Sept 29 | Documentation | Documented database schema and relationships | 1.5 hours | - |
 
