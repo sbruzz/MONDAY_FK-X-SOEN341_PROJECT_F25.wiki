@@ -30,8 +30,8 @@
 | Sept 16 | Team meeting | Mid-sprint check-in | 1.5 hours | - |
 | Sept 17 | Backend development | Implemented login logic with BCrypt | 5 hours | Task.30 |
 | Sept 18 | Backend development | Added password hashing on signup | 3 hours | Task.30 |
-| Sept 19 | Testing | Tested authentication with all user roles | 3 hours | Task.31 |
-| Sept 20 | Backend development | Implemented signup logic for students | 4 hours | Task.31 |
+| Sept 19 | Testing | Tested authentication with all user roles | 3 hours | Task.32 |
+| Sept 20 | Backend development | Implemented signup logic for students | 4 hours | Task.32 |
 | Sept 21 | Bug fixing | Fixed BCrypt work factor configuration | 2 hours | Task.30 |
 
 **Total Time This Week:** 18.5 hours
@@ -45,10 +45,10 @@
 | Date | Activity | Description | Time Spent | Related Issue/Task |
 |------|----------|-------------|------------|-------------------|
 | Sept 24 | Team meeting | Sprint 1 review and retrospective | 2 hours | - |
-| Sept 25 | Backend development | Continued work on authentication system | 3 hours | Task.30, Task.31 |
-| Sept 26 | Testing | Tested authentication with all user roles | 2 hours | Task.31 |
+| Sept 25 | Backend development | Continued work on authentication system | 3 hours | Task.30, Task.32 |
+| Sept 26 | Testing | Tested authentication with all user roles | 2 hours | Task.32 |
 | Sept 27 | Backend development | Bug fixes and code cleanup | 4 hours | - |
-| Sept 28 | Testing | End-to-end testing of authentication flow | 2.5 hours | Task.31 |
+| Sept 28 | Testing | End-to-end testing of authentication flow | 2.5 hours | Task.32 |
 | Sept 29 | Documentation | Added XML comments to Page Models | 1.5 hours | - |
 
 **Total Time This Week:** 15 hours
