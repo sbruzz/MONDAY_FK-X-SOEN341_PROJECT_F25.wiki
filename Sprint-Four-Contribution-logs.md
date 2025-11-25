@@ -6,6 +6,6 @@ TBD
 ### Dmitrii Cazacu
 TBD
 ### Nand Patel
-TBD
+- [S.04 NP Contribution Log](S.04-NP-contribution-log)
 ### Kevin Ung
 TBD
